@@ -1,0 +1,2 @@
+# LinguaDiyora-
+Easy learning 
