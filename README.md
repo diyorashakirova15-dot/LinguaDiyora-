@@ -1,2 +1,2 @@
-# LinguaDiyora-
+# LinguaDiyora
 Easy learning 
